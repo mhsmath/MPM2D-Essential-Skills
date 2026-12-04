@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill 19 Solve with the quadratic formula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="back" href="../index.html">← All MPM2D skills</a>
+    <span class="eyebrow">MPM2D · Essential Skill 19</span>
+    <h1>Solve with the quadratic formula</h1>
+    <nav aria-label="On this page"><a href="#watch">1. Watch</a><a href="#remember">2. Remember</a><a href="#practice">3. Practice</a><a href="#note">4. Review: Note</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="watch" aria-labelledby="h-watch">
+    <h2 id="h-watch">Watch</h2>
+    <p class="lead">The video stops after each step. Read what to do next. Try it on paper. Then press Continue.</p>
+    <div class="stage" id="stage">
+      <video id="vid" preload="metadata" playsinline></video>
+    </div>
+    <div class="bar" id="bar" aria-hidden="true"><i id="fill"></i></div>
+    <div class="prompt" id="prompt" aria-live="polite">
+      <p><strong id="ptitle">Ready?</strong><span id="ptext">Get paper and a pencil. The video will wait for you after each step.</span></p>
+      <button class="btn" id="go" type="button">Start</button>
+    </div>
+    <ul class="chips" id="chips" aria-label="Jump to a part of the video"></ul>
+    <p class="small">Click a part to watch it again. Turn your sound on.</p>
+  </section>
+
+  <section id="remember" aria-labelledby="h-rem">
+    <h2 id="h-rem">Remember</h2>
+    <p class="lead">Use this for any equation that looks like ax<sup>2</sup> + bx + c = 0.</p>
+    <div class="card">
+      <div class="formula" aria-label="x equals negative b plus or minus the square root of b squared minus 4 a c, all divided by 2 a">
+        <span>x =</span>
+        <span class="frac"><span>−b ± √<span class="root">b<sup>2</sup> − 4ac</span></span><span>2a</span></span>
+      </div>
+      <ol class="steps">
+        <li><span><strong>Find a, b and c.</strong> a is the number in front of x<sup>2</sup>. b is the number in front of x. c is the number alone.</span></li>
+        <li><span><strong>Put the numbers into the formula.</strong> Use brackets around each number.</span></li>
+        <li><span><strong>Work out the number under the square root.</strong> Then take the square root.</span></li>
+        <li><span><strong>Find the two answers.</strong> Use plus, then use minus.</span></li>
+      </ol>
+      <p class="watch"><strong>Watch out!</strong> Divide by 2a, not by 2. Keep the sign with the number: in x<sup>2</sup> − 4x + 1 = 0, b is −4.</p>
+    </div>
+  </section>
+
+  <section id="practice" aria-labelledby="h-prac">
+    <h2 id="h-prac">Practice</h2>
+    <p class="lead">Work on paper. Round to two decimal places. Type your answers and press Check.</p>
+    <div class="score" id="score" aria-live="polite">0 of 10 correct</div>
+    <div class="qs" id="qs"></div>
+    <h3 class="sub">Want it on paper?</h3>
+    <p class="links"><a href="files/MPM2D_ES19_Quadratic_Formula_Practice.pdf" target="_blank" rel="noopener">Print the practice sheet (PDF)</a><a href="files/MPM2D_ES19_Quadratic_Formula_Practice.docx" target="_blank" rel="noopener">Word version</a></p>
+  </section>
+
+  <section id="note" aria-labelledby="h-note">
+    <h2 id="h-note">Review</h2>
+    <p class="lead">This is the note. Read it when you want to see every step written out. Tap a page to see it larger.</p>
+    <p class="links"><a href="files/MPM2D_ES19_Quadratic_Formula_Note.pdf" target="_blank" rel="noopener">Open the note (PDF)</a><a href="files/MPM2D_ES19_Quadratic_Formula_Note.docx" target="_blank" rel="noopener">Word version</a></p>
+    <div class="note">
+      <div class="card">
+        <h3>Example 1: a, b and c are all positive</h3>
+        <p class="ex">Solve <span class="eq">2x<sup>2</sup> + 5x + 1 = 0</span>. Round to two decimal places.</p>
+        <ol class="steps">
+          <li><span><strong>Find a, b and c.</strong><span class="hint">a is in front of x<sup>2</sup>. b is in front of x. c is the number alone.</span><span class="work"><span>a = 2</span><span>b = 5</span><span>c = 1</span></span></span></li>
+          <li><span><strong>Put the numbers into the formula.</strong><span class="hint">Use brackets around each number.</span><span class="work"><span>x = <span class="frac"><span>−5 ± √<span class="root">5<sup>2</sup> − 4(2)(1)</span></span><span>2(2)</span></span></span></span></span></li>
+          <li><span><strong>Work out the number under the square root.</strong> Then take the square root.<span class="work"><span>5<sup>2</sup> − 4(2)(1) = 25 − 8 = 17</span><span>√17 ≈ 4.12</span></span></span></li>
+          <li><span><strong>Find the two answers.</strong> Use plus, then use minus.<span class="work red"><span>x = <span class="frac"><span>−5 + 4.12</span><span>4</span></span> ≈ −0.22</span><span>x = <span class="frac"><span>−5 − 4.12</span><span>4</span></span> ≈ −2.28</span></span></span></li>
+        </ol>
+        <p class="answer"><strong>Answer:</strong> x ≈ −0.22 and x ≈ −2.28</p>
+        <p class="watch"><strong>Watch out!</strong> Divide by 2a, not by 2. Here 2a is 2 × 2 = 4. The whole top is divided by 4.</p>
+      </div>
+      <div class="card">
+        <h3>Example 2: b and c are negative</h3>
+        <p class="ex">Solve <span class="eq">2x<sup>2</sup> − 3x − 4 = 0</span>. Round to two decimal places.</p>
+        <ol class="steps">
+          <li><span><strong>Find a, b and c.</strong><span class="hint">a is in front of x<sup>2</sup>. b is in front of x. c is the number alone.</span><span class="work"><span>a = 2</span><span>b = −3</span><span>c = −4</span></span></span></li>
+          <li><span><strong>Put the numbers into the formula.</strong><span class="hint">Use brackets around each number.</span><span class="work"><span>x = <span class="frac"><span>−(−3) ± √<span class="root">(−3)<sup>2</sup> − 4(2)(−4)</span></span><span>2(2)</span></span></span></span></span></li>
+          <li><span><strong>Work out the number under the square root.</strong> Then take the square root.<span class="work"><span>(−3)<sup>2</sup> − 4(2)(−4) = 9 + 32 = 41</span><span>√41 ≈ 6.40</span></span></span></li>
+          <li><span><strong>Find the two answers.</strong> Use plus, then use minus.<span class="work red"><span>x = <span class="frac"><span>3 + 6.40</span><span>4</span></span> ≈ 2.35</span><span>x = <span class="frac"><span>3 − 6.40</span><span>4</span></span> ≈ −0.85</span></span></span></li>
+        </ol>
+        <p class="answer"><strong>Answer:</strong> x ≈ 2.35 and x ≈ −0.85</p>
+        <p class="watch"><strong>Watch out!</strong> Keep the sign with the number: b = −3 and c = −4. So −(−3) = 3, and −4(2)(−4) = +32.</p>
+      </div>
+    </div>
+    <h3 class="sub">More worked examples</h3>
+    <p class="links"><a href="files/MPM2D_ES19_Quadratic_Formula_Sample_Solutions.pdf" target="_blank" rel="noopener">Open the sample solutions (PDF)</a><a href="files/MPM2D_ES19_Quadratic_Formula_Sample_Solutions.docx" target="_blank" rel="noopener">Word version</a></p>
+    <div class="row"><button class="btn ghost" type="button" data-toggle="examples" data-hide="Hide the sample solutions" aria-expanded="false">Show the sample solutions</button></div>
+    <div class="reveal sheets" id="examples" hidden>
+      <a href="img/examples-1.png" target="_blank" rel="noopener" title="Open this page larger"><img src="img/examples-1.png" alt="Sample solutions, page 1" loading="lazy"></a>
+      <a href="img/examples-2.png" target="_blank" rel="noopener" title="Open this page larger"><img src="img/examples-2.png" alt="Sample solutions, page 2" loading="lazy"></a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Merivale High School Mathematics · MPM2D Essential Skills</footer>
+<script>
+window.SKILL = {"videos": [{"label": "", "src": "video.mp4", "poster": "poster.jpg", "dur": 88.511, "parts": [{"name": "The question", "start": 0, "stop": 13.77, "title": "Your turn.", "text": "Next: Find a, b and c. Try it on paper. Then press Continue to check."}, {"name": "Step 1", "start": 13.92, "stop": 26.02, "title": "Your turn.", "text": "Next: Write the formula. Put the numbers in. Try it on paper. Then press Continue to check."}, {"name": "Step 2", "start": 26.17, "stop": 39.59, "title": "Your turn.", "text": "Next: Work out the number under the square root. Try it on paper. Then press Continue to check."}, {"name": "Step 3", "start": 39.74, "stop": 55.34, "title": "Your turn.", "text": "Next: Find the two answers. Use plus, then use minus. Try it on paper. Then press Continue to check."}, {"name": "Step 4", "start": 55.49, "stop": 78.36, "title": "Almost done.", "text": "Did you get the same answer? Press Continue for one thing to watch out for."}, {"name": "Watch out", "start": 78.51, "stop": null, "title": "", "text": ""}]}]};
+(function () {
+  window.SKILL.videos[0].parts = [
+    { name: "The question", start: 0,     stop: 13.75, title: "Stop and think.", text: "Can you find a, b and c? Write them down. Then press Continue to check." },
+    { name: "Step 1",       start: 13.92, stop: 26.0,  title: "Your turn.", text: "Write the formula. Put a, b and c into it. Then press Continue to check." },
+    { name: "Step 2",       start: 26.17, stop: 39.6,  title: "Your turn.", text: "Work out the number under the square root. Then press Continue to check." },
+    { name: "Step 3",       start: 39.74, stop: 55.35, title: "Your turn.", text: "Find the two answers. Use plus, then use minus. Then press Continue to check." },
+    { name: "Step 4",       start: 55.49, stop: 78.35, title: "Almost done.", text: "Did you get the same two answers? Press Continue for one thing to watch out for." },
+    { name: "Watch out",    start: 78.51, stop: null,  title: "", text: "" }
+  ];
+  window.SKILL.questions = [
+    { n: 1, text: "Fill in the blanks to solve", eq: "2x^2 + 6x + 1 = 0", fields: [["a =", 2], ["b =", 6], ["c =", 1], ["Number under the square root =", 28], ["The square root is about", 5.29], ["2a =", 4]], pair: [-0.18, -2.82],
+      how: "a = 2, b = 6, c = 1. Under the root: 36 − 8 = 28. √28 ≈ 5.29. x = (−6 ± 5.29) ÷ 4, so x ≈ −0.18 and x ≈ −2.82." },
+    { n: 2, text: "Solve", eq: "5x^2 + 9x + 2 = 0", pair: [-0.26, -1.54], how: "a = 5, b = 9, c = 2. Under the root: 81 − 40 = 41. √41 ≈ 6.40. x = (−9 ± 6.40) ÷ 10, so x ≈ −0.26 and x ≈ −1.54." },
+    { n: 3, text: "Solve", eq: "x^2 − 4x + 1 = 0", pair: [3.73, 0.27], how: "a = 1, b = −4, c = 1. Under the root: 16 − 4 = 12. √12 ≈ 3.46. x = (4 ± 3.46) ÷ 2, so x ≈ 3.73 and x ≈ 0.27." },
+    { n: 4, text: "Solve", eq: "2x^2 − 7x + 1 = 0", pair: [3.35, 0.15], how: "a = 2, b = −7, c = 1. Under the root: 49 − 8 = 41. √41 ≈ 6.40. x = (7 ± 6.40) ÷ 4, so x ≈ 3.35 and x ≈ 0.15." },
+    { n: 5, text: "Solve", eq: "x^2 + 2x − 5 = 0", pair: [1.45, -3.45], how: "a = 1, b = 2, c = −5. Under the root: 4 + 20 = 24. √24 ≈ 4.90. x = (−2 ± 4.90) ÷ 2, so x ≈ 1.45 and x ≈ −3.45." },
+    { n: 6, text: "Solve. The square root works out to a whole number.", eq: "2x^2 + 7x + 3 = 0", pair: [-0.5, -3], how: "a = 2, b = 7, c = 3. Under the root: 49 − 24 = 25. √25 = 5. x = (−7 ± 5) ÷ 4, so x = −0.5 and x = −3." },
+    { n: 7, text: "Write a, b and c. Do not solve.", eq: "3x^2 − x + 7 = 0", fields: [["a =", 3], ["b =", -1], ["c =", 7]], how: "a = 3, b = −1, c = 7. Keep the sign with the number. No number in front of x means 1, so −x means b = −1." },
+    { n: 8, text: "Which one is correct for", eq: "2x^2 + 9x + 4 = 0", opts: ["x = <span class=\"frac\"><span>−9 ± √<span class=\"root\">9^2 − 4(2)(4)</span></span><span>2(2)</span></span>", "x = <span class=\"frac\"><span>9 ± √<span class=\"root\">9^2 − 4(2)(4)</span></span><span>2(2)</span></span>", "x = <span class=\"frac\"><span>−9 ± √<span class=\"root\">9^2 − 4(2)(4)</span></span><span>2</span></span>"], ans: 0,
+      how: "The first one is correct. The second has 9 on top, but −b is −9. The third divides by 2, but 2a is 2 × 2 = 4." },
+    { n: 9, text: "True or false? In this equation, b = 4.", eq: "x^2 − 4x + 1 = 0", opts: ["True", "False"], ans: 1, how: "False. The sign belongs to the number, so b = −4." },
+    { n: 10, text: "Maya solved 3x^2 + 7x + 2 = 0. She wrote x = (−7 ± 5) ÷ 2 and got x = −1 and x = −6. She made a mistake. Find the correct answers.", eq: "", pair: [-0.33, -2],
+      how: "Maya divided by 2. The bottom is 2a = 2 × 3 = 6. x = (−7 ± 5) ÷ 6, so x ≈ −0.33 and x = −2." }
+  ];
+})();
+</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
